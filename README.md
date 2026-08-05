@@ -98,21 +98,6 @@ I'm currently expanding into **Generative AI**, **LLMs**, **AI Agents**, **MCP S
 </tr>
 </table>
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dev-devendra21&show_icons=true&theme=dark&hide_border=true&count_private=true" width="49%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dev-devendra21&theme=dark&hide_border=true" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-devendra21&layout=compact&theme=dark&hide_border=true" width="49%" />
-</p>
-
----
-
 ## ✍️ Latest Articles
 
 📝 Read my technical writing on **[Hashnode](https://devendrakumar456.hashnode.dev/)**
