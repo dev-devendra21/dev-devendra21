@@ -1,6 +1,6 @@
 # Hi 👋, I'm Devendra Chandana
 
-###  A Full Stack Javascript developer
+###  Web developer
 
 - 🔭 I'm currently working on **Building production-ready full-stack applications with React, Node.js, Express.js, PostgreSQL, and modern backend architectures.**
 
