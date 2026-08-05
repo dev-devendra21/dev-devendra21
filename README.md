@@ -28,81 +28,68 @@
 <a href="https://leetcode.com/devendrakumar07" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="devendrakumar07" height="30" width="40" /></a>
 </p>
 
-## 💻 Languages & Tools
+<h2 align="center">💻 Tech Stack</h2>
 
-<table>
+<table align="center">
 <tr>
-<td width="50%" valign="top">
+
+<td align="center" width="50%">
 
 ### 🎨 Frontend
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap,sass&perline=5" />
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,redux,tailwind,bootstrap&theme=dark&perline=5" />
 
 </td>
 
-<td width="50%" valign="top">
+<td align="center" width="50%">
 
 ### ⚙️ Backend
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,php,python&perline=4" />
-</p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,php&theme=dark&perline=4" />
 
 </td>
+
 </tr>
 
 <tr>
-<td width="50%" valign="top">
+
+<td align="center">
 
 ### 🗄️ Database
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,firebase&perline=4" />
-</p>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,firebase&theme=dark&perline=4" />
 
 </td>
 
-<td width="50%" valign="top">
+<td align="center">
 
 ### ☁️ DevOps & Cloud
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,git,linux,postman,figma,jest&perline=4" />
-</p>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,git,linux,postman,figma,jest&theme=dark&perline=4" />
 
 </td>
+
 </tr>
 
 <tr>
-<td colspan="2">
 
-### 🤖 AI & Emerging Technologies
+<td colspan="2" align="center">
 
-<p align="center">
+### 🤖 AI Engineering
+
+<p>
 
 <img src="https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logo=chainlink&logoColor=white" />
-<img src="https://img.shields.io/badge/RAG-0052CC?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RAG-2563EB?style=for-the-badge" />
 <img src="https://img.shields.io/badge/LLMs-FF6B35?style=for-the-badge" />
-<img src="https://img.shields.io/badge/AI%20Agents-7B61FF?style=for-the-badge" />
-<img src="https://img.shields.io/badge/MCP-00A67E?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AI_Agents-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/MCP-059669?style=for-the-badge" />
 
 </p>
 
 </td>
+
 </tr>
 
-<tr>
-<td colspan="2">
-
-### 🛠️ Other Technologies
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=codeigniter,svelte&perline=2" />
-</p>
-
-</td>
-</tr>
 </table>
 
