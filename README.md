@@ -1,51 +1,83 @@
-# Hi 👋, I'm Devendra Chandana
+<h1 align="center">Hi 👋, I'm Devendra Chandana</h1>
 
-###  Web developer
+<h3 align="center">
+Full-Stack Software Engineer | MERN Stack | Backend Engineering | AI Enthusiast
+</h3>
 
-- 🔭 I'm currently working on **Building production-ready full-stack applications with React, Node.js, Express.js, PostgreSQL, and modern backend architectures.**
-
-- 🌱 I'm currently learning **Generative AI, LLM applications, AI agents, MCP servers, RAG systems**
-
-- 👯 I'm looking to collaborate on **Open-source projects, AI-powered applications, developer tools, and SaaS products.**
-
-- 🤝 I'm looking for help with **Advanced AI engineering, cloud infrastructure, system design, and deploying scalable applications.**
-
-- 💬 Ask me about **React, JavaScript, TypeScript, Node.js, Express.js, databases, REST APIs, and full-stack development.**
-
-- 📫 How to reach me **devendrakumaraa@gmail.com**
-
-- ⚡ Fun fact **I enjoy exploring how AI systems work under the hood and combining them with full-stack applications to build useful products.**
-
-- 📝 I regularly write articles on **[https://devendrakumar456.hashnode.dev/](https://devendrakumar456.hashnode.dev/)**
-
-- 📄 Know about my experiences **[https://drive.google.com/file/d/1MbZrUu9oYb4rPvsMahcqFoceumcsJ17O/view?usp=sharing](https://drive.google.com/file/d/1MbZrUu9oYb4rPvsMahcqFoceumcsJ17O/view?usp=sharing)**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/dev-devendra21" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="dev-devendra21" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/devendra-chandana" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="devendra-chandana" height="30" width="40" /></a>
-<a href="https://hackerrank.com/devendrakumaraa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="devendrakumaraa" height="30" width="40" /></a>
-<a href="https://leetcode.com/devendrakumar07" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="devendrakumar07" height="30" width="40" /></a>
+<p align="center">
+Building scalable web applications, modern backend systems, and AI-powered solutions.
 </p>
 
-<h2 align="center">💻 Tech Stack</h2>
+<p align="center">
+<a href="https://github.com/dev-devendra21">
+<img src="https://img.shields.io/badge/GitHub-dev--devendra21-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-<table align="center">
+<a href="https://linkedin.com/in/devendra-chandana">
+<img src="https://img.shields.io/badge/LinkedIn-Devendra%20Chandana-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://devendrakumar456.hashnode.dev">
+<img src="https://img.shields.io/badge/Hashnode-Blog-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" />
+</a>
+
+<a href="mailto:devendrakumaraa@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a **Full-Stack Software Engineer** specializing in the **MERN Stack**, passionate about building scalable, secure, and production-ready web applications.
+
+I enjoy working across the entire development lifecycle—from creating intuitive frontend experiences to designing backend architectures, REST APIs, databases, and cloud-native deployments.
+
+Currently, I'm expanding my expertise in **Generative AI**, **LLMs**, **AI Agents**, **MCP Servers**, and **Retrieval-Augmented Generation (RAG)** while continuing to build modern full-stack applications.
+
+- 🚀 Building scalable Full-Stack applications
+- 🌱 Learning AI Engineering, Agentic AI, MCP & RAG
+- ☁️ Exploring AWS, Kubernetes & System Design
+- 🤝 Open to collaborating on Open Source, SaaS & AI projects
+- 💬 Ask me about React, Next.js, Node.js, Express.js, TypeScript, MongoDB, PostgreSQL, REST APIs & Backend Development
+- ✍️ Writing technical articles on Hashnode
+
+---
+
+## 🚀 Current Focus
+
+- ⚡ Full-Stack Web Development
+- 🏗 Backend Architecture
+- ☁️ Cloud Computing (AWS)
+- 🐳 Docker & Kubernetes
+- 🤖 AI Agents & LLM Applications
+- 📚 System Design
+
+---
+
+# 💻 Tech Stack
+
+<table>
 <tr>
 
-<td align="center" width="50%">
+<td width="50%" valign="top">
 
 ### 🎨 Frontend
 
+<p align="center">
 <img src="https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,redux,tailwind,bootstrap&theme=dark&perline=5" />
+</p>
 
 </td>
 
-<td align="center" width="50%">
+<td width="50%" valign="top">
 
 ### ⚙️ Backend
 
+<p align="center">
 <img src="https://skillicons.dev/icons?i=nodejs,express,python,php&theme=dark&perline=4" />
+</p>
 
 </td>
 
@@ -53,19 +85,23 @@
 
 <tr>
 
-<td align="center">
+<td valign="top">
 
 ### 🗄️ Database
 
+<p align="center">
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,firebase&theme=dark&perline=4" />
+</p>
 
 </td>
 
-<td align="center">
+<td valign="top">
 
 ### ☁️ DevOps & Cloud
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,git,linux,postman,figma,jest&theme=dark&perline=4" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,git,github,linux,postman,jest&theme=dark&perline=4" />
+</p>
 
 </td>
 
@@ -73,15 +109,15 @@
 
 <tr>
 
-<td colspan="2" align="center">
+<td colspan="2">
 
 ### 🤖 AI Engineering
 
-<p>
+<p align="center">
 
-<img src="https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logo=chainlink&logoColor=white" />
-<img src="https://img.shields.io/badge/RAG-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LangChain-121212?style=for-the-badge" />
 <img src="https://img.shields.io/badge/LLMs-FF6B35?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RAG-2563EB?style=for-the-badge" />
 <img src="https://img.shields.io/badge/AI_Agents-7C3AED?style=for-the-badge" />
 <img src="https://img.shields.io/badge/MCP-059669?style=for-the-badge" />
 
@@ -93,3 +129,43 @@
 
 </table>
 
+
+## ✍️ Latest Articles
+
+- 📝 https://devendrakumar456.hashnode.dev/
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://github.com/dev-devendra21">
+<img src="https://skillicons.dev/icons?i=github" width="50"/>
+</a>
+
+<a href="https://linkedin.com/in/devendra-chandana">
+<img src="https://skillicons.dev/icons?i=linkedin" width="50"/>
+</a>
+
+<a href="https://hackerrank.com/devendrakumaraa">
+<img src="https://cdn.simpleicons.org/hackerrank/00EA64" width="50"/>
+</a>
+
+<a href="https://leetcode.com/devendrakumar07">
+<img src="https://cdn.simpleicons.org/leetcode/FFA116" width="50"/>
+</a>
+
+<a href="mailto:devendrakumaraa@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" width="50"/>
+</a>
+
+</p>
+
+---
+
+<p align="center">
+
+💡 *"Code with purpose. Build for impact. Learn continuously."*
+
+</p>
