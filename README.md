@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Devendra Chandana 👋</h1>
+<h1 align="center">Hi there, I'm CH Devendra 👋</h1>
 
 <h3 align="center">Full-Stack Software Engineer | MERN Stack | Frontend Engineering | Backend Engineering | AI Enthusiast</h3>
 
