@@ -1,6 +1,6 @@
 <h1 align="center">Hi there, I'm CH Devendra 👋</h1>
 
-<h3 align="center">Full-Stack Software Engineer | MERN Stack | Frontend Engineering | Backend Engineering | AI Enthusiast</h3>
+<h3 align="center">Full-Stack Developer | MERN Stack | Frontend Engineering | Backend Engineering | AI Enthusiast</h3>
 
 <p align="center">
   Building scalable web applications, modern backend and frontend systems, and AI-powered solutions.
